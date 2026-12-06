@@ -47,9 +47,3 @@ Firebase config is required. `firebase_options.dart` is present in the repo.
 ## Screenshots
 
 Screenshots to be added.
-
-## Known limitations
-
-- The app title is still the template value `Flutter Demo`.
-- The Cohere service (`cohere_service.dart`) is present by filename only; its implementation was not reviewed here, so this README does not describe what it does.
-- The only test in the repo is `widget_test.dart`; its contents were not reviewed.
